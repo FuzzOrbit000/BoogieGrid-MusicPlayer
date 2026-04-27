@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio Visualizer</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="libraries/p5.min.js"></script>
+  </head>
+  <body>
+    <audio id="demo-audio" loop></audio>
+
+    <div id="controls">
+
+      <!-- Left: Playback -->
+      <div id="left-controls">
+        <button id="play-btn" disabled>&#9654; Play</button>
+        <div id="volume-row">
+          <label for="vol-slider">Vol</label>
+          <input type="range" id="vol-slider" min="0" max="1" step="0.01" value="0.5">
+        </div>
+      </div>
+
+      <div class="sep"></div>
+
+      <!-- Center: Theme switcher -->
+      <div id="theme-controls">
+        <div id="theme-row">
+          <button id="theme-prev" class="theme-btn" title="Previous theme (←)">&#9664;</button>
+          <span id="mode-label">Day</span>
+          <button id="theme-next" class="theme-btn" title="Next theme (→)">&#9654;</button>
+        </div>
+        <div class="ctrl-hint">Day &rarr; Dusk &rarr; Night</div>
+      </div>
+
+      <div class="sep"></div>
+
+      <!-- Right: Audio source -->
+      <div id="right-controls">
+        <div id="upload-row">
+          <label for="audio-upload" id="upload-label">Upload Audio</label>
+          <input type="file" id="audio-upload" accept="audio/*">
+        </div>
+        <div id="upload-encourage">Drop in your own track — the visuals will dance to it.</div>
+        <div id="song-name">Jazz.mp3</div>
+      </div>
+
+    </div>
+
+    <!-- Keyboard shortcut reference fixed at top-right -->
+    <div id="key-hints">
+      <span>Space</span> Play / Pause &nbsp;·&nbsp;
+      <span>&#8592; &#8594;</span> Theme &nbsp;·&nbsp;
+      <span>Drag</span> Rotate view
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>
