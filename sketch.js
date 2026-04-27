@@ -325,7 +325,6 @@ function setup() {
   document.getElementById('audio-upload').addEventListener('change', function (e) {
     let file = e.target.files[0];
     if (!file) return;
-    document.getElementById('demo-select').selectedIndex = -1;
     switchSource(URL.createObjectURL(file), file.name);
   });
 }
